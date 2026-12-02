@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">IronLog</string>
+
+    <!-- Navigation -->
+    <string name="nav_workout">Workout</string>
+    <string name="nav_routines">Routines</string>
+    <string name="nav_history">History</string>
+
+    <!-- Home / Workout Tab -->
+    <string name="home_greeting_question">What are we training today?</string>
+    <string name="home_greeting_morning">Morning Session</string>
+    <string name="home_greeting_afternoon">Afternoon Lift</string>
+    <string name="home_greeting_evening">Evening Grind</string>
+    <string name="home_streak_title">Training Streak</string>
+    <string name="home_streak_days_plural">%1$d day streak</string>
+    <string name="home_streak_zero">Start your streak today</string>
+    <string name="home_weekly_sessions">%1$d sessions this week</string>
+    <string name="home_your_routines">Your Routines</string>
+    <string name="home_empty_title">Build Your Training Split</string>
+    <string name="home_empty_subtitle">Create custom routine days or load a proven split to start logging in seconds.</string>
+    <string name="home_create_routine_cta">Create Custom Routine</string>
+    <string name="home_load_ppl_cta">Quick Start: Push / Pull / Legs</string>
+    <string name="home_load_6day_cta">Quick Start: 6-Day PPL Split</string>
+    <string name="cd_toggle_dark_mode">Toggle dark mode</string>
+    <string name="cd_streak_icon">Workout streak indicator</string>
+    <string name="cd_start_routine">Start %1$s workout</string>
+
+    <!-- Active Workout -->
+    <string name="active_workout_finish">Finish</string>
+    <string name="active_workout_discard">Discard</string>
+    <string name="active_workout_discard_title">Discard workout?</string>
+    <string name="active_workout_discard_body">Your unsaved sets from this session will be lost.</string>
+    <string name="active_workout_keep_training">Keep Training</string>
+    <string name="active_workout_add_body_weight">Add today\'s body weight</string>
+    <string name="active_workout_body_weight_logged">Body Weight: %1$s kg</string>
+    <string name="active_workout_body_weight_dialog_title">Today\'s Body Weight</string>
+    <string name="active_workout_body_weight_label">Weight (kg)</string>
+    <string name="active_workout_set_column">SET</string>
+    <string name="active_workout_kg_column">KG</string>
+    <string name="active_workout_reps_column">REPS</string>
+    <string name="active_workout_done_column">DONE</string>
+    <string name="active_workout_add_set">Add Set</string>
+    <string name="active_workout_add_exercise">Add Exercise to Session</string>
+    <string name="active_workout_rest_timer">Rest Timer</string>
+    <string name="active_workout_rest_done">Rest Complete</string>
+    <string name="cd_elapsed_timer">Elapsed workout time</string>
+    <string name="cd_body_weight">Log today\'s body weight</string>
+    <string name="cd_complete_set">Mark set %1$d complete</string>
+    <string name="cd_remove_set">Remove set %1$d</string>
+    <string name="cd_rest_play_pause">Start or pause rest timer</string>
+    <string name="cd_rest_reset">Reset rest timer</string>
+
+    <!-- Workout Summary -->
+    <string name="summary_title">Workout Complete</string>
+    <string name="summary_subtitle">Great work finishing %1$s</string>
+    <string name="summary_time_consumed">Time Consumed</string>
+    <string name="summary_total_volume">Total Volume</string>
+    <string name="summary_sets_completed">Sets Completed</string>
+    <string name="summary_body_weight">Body Weight</string>
+    <string name="summary_done">Done</string>
+
+    <!-- Routines Tab -->
+    <string name="routines_title">Routines</string>
+    <string name="routines_subtitle">Design your split once, lift anywhere offline</string>
+    <string name="routines_new_day">New Routine Day</string>
+    <string name="routines_new_split">Quick Split</string>
+    <string name="routines_edit_day_title">Edit Routine Day</string>
+    <string name="routines_add_exercise">Add Exercise</string>
+    <string name="routines_exercise_name_label">Exercise Name</string>
+    <string name="routines_muscle_group_label">Muscle Focus (optional)</string>
+    <string name="routines_day_name_label">Day Name (e.g., Push, Pull, Legs)</string>
+    <string name="routines_split_name_label">Split Name (e.g., PPL Split)</string>
+    <string name="routines_empty_exercises">No exercises yet. Tap below to add your first lift.</string>
+    <string name="routines_delete_day">Delete Routine</string>
+    <string name="cd_move_up">Move up</string>
+    <string name="cd_move_down">Move down</string>
+    <string name="cd_delete_exercise">Delete exercise</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_edit_routine">Edit routine</string>
+
+    <!-- History Tab -->
+    <string name="history_title">History</string>
+    <string name="history_subtitle">Your offline training log &amp; volume progress</string>
+    <string name="history_empty_title">No Completed Workouts Yet</string>
+    <string name="history_empty_subtitle">Finish a workout from the Workout tab to track your volume, duration, and streaks here.</string>
+    <string name="history_clear_filter">Show All</string>
+    <string name="history_total_volume_label">Volume</string>
+    <string name="history_duration_label">Duration</string>
+    <string name="history_delete_session">Delete Workout</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_workout_banner">Athletic strength training banner</string>
+
+    <!-- Common -->
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_add">Add</string>
+    <string name="common_close">Close</string>
+</resources>

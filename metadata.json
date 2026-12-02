@@ -1,0 +1,6 @@
+{
+  "name": "IronLog",
+  "description": "Offline-first workout tracker with custom splits, live set logging, rest timer, body weight tracking, and workout history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
